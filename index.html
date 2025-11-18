@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Language Learning</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Language Learning</h1>
+
+<div id="progress">Слово <span id="step">0</span> з <span id="total">0</span></div>
+
+<div class="card">
+    <div id="word"></div>
+    <input type="text" id="answer" placeholder="Введіть переклад...">
+    <button id="check">Перевірити</button>
+</div>
+
+<div id="score">
+    Правильних: <span id="correct">0</span><br>
+    Неправильних: <span id="wrong">0</span>
+</div>
+<div id="modal">
+    <div id="modal-content">
+        <h2>Ваш результат</h2>
+        <p id="result-text"></p>
+        <button id="restart">Почати знову</button>
+    </div>
+</div>
+
+<script src="js.js"></script>
+</body>
+</html>
